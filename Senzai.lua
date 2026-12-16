@@ -689,6 +689,7 @@ local function SpawnSenzai(sightValue)
 end
 
 local function CreateSettingsGui()
+	--[[
 	local screenGui = Instance.new("ScreenGui")
 	screenGui.Name = "SenzaiSettings"
 	screenGui.ResetOnSpawn = false
@@ -752,6 +753,9 @@ local function CreateSettingsGui()
 			screenGui:Destroy()
 		end
 	end)
+	]]
+
+	SpawnSenzai(100)
 end
 
 player.CharacterAdded:Connect(function(newChar)
